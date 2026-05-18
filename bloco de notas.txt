@@ -1,0 +1,17 @@
+Crimson Hues 
+
+RGB 100,13,20 
+RGB 128,14,19
+RGB 173,40,49
+
+titulos 
+Shrikhand 
+ font-family: "Shrikhand", serif;
+  font-weight: 400;
+  font-style: normal;
+
+textos 
+DM Serif Display
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;

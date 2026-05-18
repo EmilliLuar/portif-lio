@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Shrikhand&display=swap');
+
+body {
+    background-color: rgb(128, 14, 19); /*cor de fundo do site */
+    text-align: center; /*alinhamento do site  */
+    color: white; /* cor das letras */
+
+}
+
+header {
+    font-family: "Playwrite GB J Guides", cursive;
+    font-weight: 400;
+    font-style: italic; /*fonte do menu de navegação*/
+    background-color: rgb(100, 13, 20); /*cor de fundo do menu */
+    display: flex; /*alinhamento dos elementos  da caixa */
+    justify-content: space-between;/*distribuição do espaço dentro da caixa*/
+
+}
+
+header img {  /* tamanho da imagem do menu de navegação */
+    height: 50px;
+    width: 50px;
+}
+
+nav a { 
+    color: white;/* cor da letra do menu de nav*/
+    text-decoration: none; /*remover o sublinhado do nav */
+    display: inline-block; /* deixa o tamanho do bloco fixo */
+    margin: 10px; /* espaço ao redor do elemento*/
+    padding: 10px 20px; /*espaçamento entre os elementos  */
+    background-color: rgb(173, 40, 49); /*cor de fundo do nav */
+    border-radius: 15px; /*borda */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /*fonte */
+
+}
+
+a { /*fonte do menu de navegação */
+    font-family: "Shrikhand", serif;
+    font-weight: 500;
+    font-style: normal;
+}  
+
+#sobremim1 {  /* define o tamanho do bloco e alinha */ 
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    justify-content: space-evenly;
+}
+
+#texto1 { /* tamanho do texto */
+    width: 400px;
+    text-align: left;
+}
+
+#sobremim1 img { /* tamanho e configurações da foto e borda */
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    border: solid 10px rgb(173, 40, 49);
+}
+
+#sobremim2 { /* alinha o tamanho do bloco */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+#caixasobremim {
+    display: flex;
+    flex-direction: column; /*direção que o bloco vai ficar */
+    align-items: center; 
+    background-color: rgb(100, 13, 20);
+    height: 400px;
+    width: 600px;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 25px; /* configurações do tamanho da caixa */ 
+}
+
+#textosobremim {
+    background-color: rgb(173, 40, 49);
+    height: 300px;
+    width: 450px;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    margin: 15px;
+    padding: 20px;
+    justify-content: center; /*configurações do texto */
+}
+
+.card1 img { /*configurações das fotos da sessão projetos , tamanho e borda */
+    width: 100%;
+    height: 300px;
+    border-radius: 5px;
+    width: 90px;
+    height: 90px;
+}
+
+.card1 { /* configurações de alinahemnto, tamanho e borda do texto de projetos */
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.card { /*conf. de alinhamento , tamanho e borda do texto de contatos  */
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    margin: 15px;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.card img { /* conf. de tamanho das imagens da sessão contatos */
+    width: 100%;
+    height: 300px;
+    border-radius: 5px;
+    width: 45px;
+    height: 45px;
+
+}
+
+.h3 { /* fonte dos textos */
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+}
+
+.h1 { /*fonte dos titulos */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+#skills { /* alinhamento da caixa maior da sessão habilidades */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+#Habilidades1 { 
+    display: flex;
+    flex-direction: column; /*direção dos textos */
+    align-items: center;
+    background-color: rgb(100, 13, 20); 
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 25px; /*conf. de tamanho , cor e alinhamento da caixa maior */
+}
+ 
+.caixahabilidade { /*conf. de tamanho , cor e alinhamento da caixa menor sessão soft skils  */ 
+    background-color: rgb(173, 40, 49);
+    height: 250px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    margin: 15px;
+    padding: 20px;
+    justify-content: center;
+
+}
+
+#habilidades2 {   /*conf. de tamanho , cor e alinhamento da caixa menor  sessão hard skills */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(100, 13, 20);
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 25px;
+}
+
+#projetos {  /*conf. de tamanho , cor e alinhamento da caixa maior  sessão projetos */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(100, 13, 20);
+    height: 400px;
+    width: 700px;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 25px;
+}
+
+.cards { /*alinhamentos dos elementos dentro da caixa maior */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.card1 {  /* conf. de tamanho e cor dos itens da caixa menor  */
+    background-color: rgb(173, 40, 49);
+    height: 250px;
+    width: 150px;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    margin: 15px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.alinhamento { /* conf. de alinhamento das ciaxas */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#contatos { /*ajuste de tamanho, cor , borda e alinahemnto da sessão projetos*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(100, 13, 20);
+    width: 65%;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 25px;
+}
+
+.card { /*ajuste da sessão entre o texto e as imagens dos contatos; caixa maior */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+}
+
+#caixacntt {/* caixa menor da sessão contatos, alinhamentos e direção das imagens e textos  */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+  
